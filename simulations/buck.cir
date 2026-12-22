@@ -1,0 +1,15 @@
+PE-01 simplified open-loop buck at 52 kHz, no LM2575 feedback
+Vinput vin 0 12
+Vdrive gate 0 PULSE(0 5 0 5n 5n 8.008u 19.23077u)
+S1 vin sw gate 0 powerSW
+.model powerSW SW(Ron=0.02 Roff=100Meg Vt=2.5 Vh=0.1)
+D1 0 sw catch
+.model catch D(Is=10n N=1 Rs=0.02)
+L1 sw out 330u Rser=0.1
+Resr out cap 0.15
+Cout cap 0 330u
+Rload out 0 10
+.tran 0 20m 0 100n
+.meas tran meanout AVG V(out) FROM 19m TO 20m
+.meas tran ripple PP V(out) FROM 19m TO 20m
+.end

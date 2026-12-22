@@ -1,0 +1,6 @@
+nominal_ohm,actual_ohm,vin_V,iin_A,vout_V,iout_A,pin_W,pout_W,efficiency_percent,ripple_mVpp,temperature_C,notes
+open,,,,,,,,,,,
+100,,,,,,,,,,,
+47,,,,,,,,,,,
+20,,,,,,,,,,,
+10,,,,,,,,,,,
